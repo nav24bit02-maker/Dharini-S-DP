@@ -1,0 +1,253 @@
+/* ========== General Reset ========== */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* ========== Header ========== */
+
+header {
+
+  background: #0077cc;
+
+  color: white;
+
+  padding: 30px 20px;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  font-size: 2.5rem;
+
+  margin-bottom: 10px;
+
+}
+
+header p {
+
+  font-size: 1.2rem;
+
+  margin-bottom: 15px;
+
+}
+
+nav a {
+
+  color: white;
+
+  margin: 0 12px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+/* ========== Sections ========== */
+
+section {
+
+  padding: 50px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  color: #0077cc;
+
+  margin-bottom: 20px;
+
+  border-bottom: 2px solid #ddd;
+
+  padding-bottom: 5px;
+
+}
+
+/* ========== About ========== */
+
+#about p {
+
+  font-size: 1.1rem;
+
+  text-align: justify;
+
+}
+
+/* ========== Skills ========== */
+
+#skills ul {
+
+  list-style: none;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+}
+
+#skills li {
+
+  background: #e0e0e0;
+
+  padding: 10px 18px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+}
+
+#skills li:hover {
+
+  background: #0077cc;
+
+  color: white;
+
+}
+
+/* ========== Projects ========== */
+
+#projects article {
+
+  background: white;
+
+  padding: 20px;
+
+  margin: 15px 0;
+
+  border-radius: 10px;
+
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+
+}
+
+#projects article:hover {
+
+  transform: scale(1.02);
+
+}
+
+/* ========== Contact Form ========== */
+
+form {
+
+  background: #fff;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+form label {
+
+  font-weight: bold;
+
+  display: block;
+
+  margin-top: 10px;
+
+}
+
+form input, form textarea {
+
+  width: 100%;
+
+  padding: 10px;
+
+  margin-top: 5px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+  outline: none;
+
+}
+
+form input:focus, form textarea:focus {
+
+  border-color: #0077cc;
+
+}
+
+form input[type="submit"] {
+
+  background: #0077cc;
+
+  color: white;
+
+  font-weight: bold;
+
+  border: none;
+
+  margin-top: 15px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+form input[type="submit"]:hover {
+
+  background: #005fa3;
+
+}
+
+/* ========== Footer ========== */
+
+footer {
+
+  background: #222;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+  margin-top: 50px;
+
+  font-size: 0.9rem;
+
+}
